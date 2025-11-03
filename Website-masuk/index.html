@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar - Keris Lelang</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Bagian kiri (form) -->
+      <div class="form-section">
+        <!-- Logo -->
+        <div class="logo">
+          <img
+            src="../Website-register/foto/trasnparantnonamelogo.png"
+            alt="Logo Keris Lelang"
+          />
+          <span>Keris Lelang</span>
+        </div>
+
+        <h2>HAI, Selamat Datang</h2>
+
+        <!-- Tombol navigasi -->
+        <div class="switch-btns">
+          <a href="../Website-masuk/index.html" class="switch-btn" id="loginBtn"
+            >Masuk</a
+          >
+          <a href="index.html" class="switch-btn active">Daftar</a>
+        </div>
+
+        <!-- Form pendaftaran -->
+        <form id="registerForm">
+          <input
+            type="text"
+            id="fullname"
+            placeholder="Nama Lengkap"
+            required
+          />
+          <input type="email" id="email" placeholder="Email" required />
+          <input
+            type="password"
+            id="password"
+            placeholder="Kata Sandi"
+            required
+          />
+          <button type="submit" class="submit-btn">Daftar</button>
+        </form>
+
+        <!-- Login alternatif -->
+        <div class="alt-login">
+          <p>Daftar dengan cara lain</p>
+          <div class="social-icons">
+            <img src="../Website-register/foto/google-Icon.png" alt="Google" />
+            <img src="../Website-register/foto/apple-icon.png" alt="Apple" />
+            <img
+              src="../Website-register/foto/facebook-icon.png"
+              alt="Facebook"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Bagian kanan (gambar) -->
+      <div class="image-section">
+        <img src="masjid Jamik Sumenep.jpg" alt="Masjid Sumenep" />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
