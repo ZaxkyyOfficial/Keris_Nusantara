@@ -1,0 +1,257 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.container {
+  display: flex;
+  width: 1050px;
+  max-width: 95%;
+  height: 700px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  background-color: white;
+}
+
+/* === Bagian kiri (Form) === */
+.form-section {
+  /* Alokasi 40% dari lebar container */
+  flex: 4;
+  background-color: #4a4646;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+/* === Logo === */
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  gap: 12px;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.logo span {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* === Judul === */
+.form-section h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #e0e0e0;
+}
+
+/* --- Tombol pilihan (Login/Daftar) --- */
+.switch-btns {
+  display: flex;
+  justify-content: center;
+  width: 300px;
+  height: 50px; /* Tinggi yang stabil untuk bentuk oval */
+  border-radius: 50px; /* Bentuk oval */
+  overflow: hidden;
+  margin-bottom: 35px;
+
+  /* Latar belakang gelap untuk bingkai pemisah */
+  background-color: #383434;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.4);
+}
+
+.switch-btns .switch-btn {
+  flex: 1;
+  /* Solusi Paling Kuat: display: grid untuk penengahan sempurna */
+  display: grid;
+  place-items: center;
+
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 0;
+  height: 100%; /* Memastikan tombol mengisi tinggi wadah */
+
+  color: #d0d0d0;
+  /* Latar belakang tombol non-aktif disamakan dengan latar belakang form-section */
+  background-color: #4a4646;
+  transition: all 0.3s ease;
+}
+
+.switch-btns .switch-btn.active {
+  background-color: #ff4b4b; /* Tombol aktif */
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 75, 75, 0.4);
+}
+
+/* === Form === */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 350px;
+}
+
+input {
+  margin-bottom: 20px;
+  padding: 14px 20px;
+  border: none; /* Hilangkan border untuk tampilan lebih bersih */
+  border-radius: 10px;
+  outline: none;
+  color: #333;
+  background-color: #f5f5f5;
+  font-size: 15px;
+  /* Tambahkan border bottom tebal untuk efek garis modern */
+  border-bottom: 3px solid #666;
+  transition: border-bottom-color 0.3s, background-color 0.3s;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+input:focus {
+  border-bottom-color: #ff4b4b; /* Fokus dengan warna merah */
+  background-color: white;
+}
+
+.submit-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff4b4b;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0 5px 15px rgba(255, 75, 75, 0.4);
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #e04242;
+  transform: translateY(-1px);
+  box-shadow: 0 7px 20px rgba(255, 75, 75, 0.5);
+}
+
+/* === Link Akun (Baru Ditambahkan) === */
+.account-link {
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px; /* Memberi jarak ke Alt-login */
+  font-size: 14px;
+  color: #d0d0d0;
+}
+
+.account-link a {
+  color: #ff4b4b; /* Warna merah agar menonjol */
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.account-link a:hover {
+  color: #ffffff; /* Lebih terang saat di-hover */
+  text-decoration: underline;
+}
+
+/* --- Login sosial (Alt-login) --- */
+.alt-login {
+  text-align: center;
+  margin-top: 35px;
+  font-size: 14px;
+  padding: 15px 20px;
+  width: 100%;
+  border-radius: 12px;
+  color: #e0e0e0;
+
+  /* Efek Glassmorphism yang lebih modern */
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background 0.3s ease;
+}
+
+.alt-login p {
+  margin-bottom: 12px;
+}
+
+.alt-login:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.3s, opacity 0.3s;
+  border-radius: 50%;
+}
+
+.social-icons img:hover {
+  transform: scale(1.05);
+  opacity: 0.8;
+}
+
+/* === Bagian kanan (Gambar) === */
+.image-section {
+  /* Alokasi 60% dari lebar container */
+  flex: 6;
+  background: #ccc;
+}
+
+.image-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* === Responsif === */
+@media (max-width: 1050px) {
+  .container {
+    width: 90%;
+    height: auto;
+  }
+  .form-section {
+    flex: 1;
+    padding: 30px 20px;
+  }
+  .image-section {
+    display: none;
+    height: 0;
+  }
+}
